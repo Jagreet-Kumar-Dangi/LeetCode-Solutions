@@ -4,10 +4,12 @@ public:
         if(i<0 ||j<0||i>=n||j>=m||vis[i][j]||grid[i][j]=='0')
             return;
         vis[i][j]=true;
+        
         dfs(i-1,j,vis,grid,n,m);
         dfs(i,j+1,vis,grid,n,m);
         dfs(i+1,j,vis,grid,n,m);
         dfs(i,j-1,vis,grid,n,m);
+        
     }
     int numIslands(vector<vector<char>>& grid) {
         int n=grid.size();
