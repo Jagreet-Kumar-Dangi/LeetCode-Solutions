@@ -416,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0912-sort-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/1882-process-tasks-using-servers) |
@@ -526,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/1096-brace-expansion-ii) |
@@ -587,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
 | [1254-number-of-closed-islands](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
@@ -670,6 +673,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [1791-find-center-of-star-graph](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -679,6 +683,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## DP on Trees
 |  |
@@ -754,4 +759,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Jagreet-Kumar-Dangi/LeetCode-Solutions/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
