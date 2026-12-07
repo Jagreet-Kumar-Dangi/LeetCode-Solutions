@@ -11,10 +11,10 @@ public:
             mpp[v].push_back({u,t});
         }
         vector<int> ways(n,0);
-        vector<int> vis(n,0);
+
         int src=0;
         ways[src]=1;
-        vis[src]=1;
+ 
         priority_queue<pair<long long,int>,vector<pair<long long,int>>,
         greater<pair<long long,int>>> pq;
         vector<long long> dis(n, LLONG_MAX);
@@ -33,7 +33,6 @@ public:
                 if(total<dis[ne] ){
                     dis[ne]=total;
                     pq.push({total,ne});
-                    vis[ne]=1;
                     ways[ne]=ways[node];
                 }else if(total==dis[ne]){
                     ways[ne]=(ways[ne]%mod+ways[node]%mod)%mod;
